@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agrotec • Order History</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">Ag</div>
+      <div class="name">Agrotec</div>
+    </div>
+    <nav class="menu">
+      <button class="item" data-route="dashboard"><span class="i">🏠</span> <span>Dashboard</span></button>
+      <button class="item active" data-route="orders"><span class="i">🧾</span> <span>View Order</span></button>
+      <button class="item" data-route="payment"><span class="i">💳</span> <span>Payment Method</span></button>
+      <button class="item" data-route="settings"><span class="i">⚙</span> <span>Settings</span></button>
+    </nav>
+
+    <button class="logout" data-route="logout">
+      Log out <span class="i">→</span>
+    </button>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand-space"></div>
+      <div class="welcome">Welcome, Ada</div>
+      <div class="header-right">
+        <button id="bell" class="bell" aria-label="Notifications">🔔</button>
+        <!-- use your real picture file here -->
+        <img class="avatar" src="profile.jpg" alt="Profile" />
+        <button class="close-x">✕</button>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <section class="content">
+      <h2 class="page-title">Order History</h2>
+
+      <p class="status status--pending">• Pending</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Maize</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">100 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">30 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦500,000</span></div>
+      </article>
+
+      <p class="status status--completed">• Completed</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Rice</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">10 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">26 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦200,000</span></div>
+      </article>
+
+      <p class="status status--failed">• Failed</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Rice</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">10 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">26 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦200,000</span></div>
+      </article>
+
+      <p class="status status--completed">• Completed</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Soya Beans</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">20 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">6 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦200,000</span></div>
+      </article>
+
+      <p class="status status--completed">• Completed</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Maize</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">30 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">6 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦150,000</span></div>
+      </article>
+
+      <p class="status status--completed">• Completed</p>
+      <article class="order-card">
+        <div class="cell"><span class="key">Product desc:</span> <span class="val">Millet</span></div>
+        <div class="cell"><span class="key">Quantity:</span> <span class="val">10 Bags</span></div>
+        <div class="cell"><span class="key">Order date:</span> <span class="val">1 July 2025</span></div>
+        <div class="cell"><span class="key">Total Price</span> <span class="val">₦50,000</span></div>
+      </article>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
